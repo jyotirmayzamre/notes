@@ -1,0 +1,9 @@
+- Cmd + D - split horizontally
+- Cmd + Shift + D - split vertically
+- Double Cmd + Enter - Focus single pane
+- Cmd + opt + Arrow Key - Switch between panes
+- Cmd + T - new tab
+- Cmd + W - close tab/pane
+- Cmd + F - find in terminal
+- Cmd + # - jump between active tabs
+- Cmd + K - clear screen
